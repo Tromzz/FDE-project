@@ -28,3 +28,4 @@ COOKIE_SECURE=false
 ```
 
 This ZIP contains application source only. Apache configuration, systemd units, DynamoDB Local binaries/data, environment secrets and GitHub Actions workflow are configured separately in the deployment/CI-CD runbook. The lab uses HTTP and DynamoDB Local and is not production-ready.
+# FDE-project
